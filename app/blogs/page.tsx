@@ -18,7 +18,7 @@ const blogs = async () => {
         {blogs.length === 0 ? (
         <p>No blogs found</p>
       ) : (
-        blogs.map((item, index) => (
+        blogs.map((item: any, index: number) => (
           <div  key={index} >
             <Link className={style.link} href={`/blogs/${item.slug}`}>
             <h2 className={style.heading2}>{item.title}</h2></Link>
