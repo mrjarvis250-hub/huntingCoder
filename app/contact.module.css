@@ -1,0 +1,114 @@
+.mainContainer {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background-color: #f9fafb;
+}
+
+.contactContainer {
+  margin: 0 auto;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: #ffffff;
+  /* Matching your purple theme */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 35vw;
+  flex-direction: column;
+  color: white;
+  padding: 7rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f3f4f6;
+  transition: box-shadow 0.2s ease;
+}
+
+.contactContainer:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.contactformh2 {
+  color: black;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  font-size: 1.4em;
+}
+
+.heading1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.heading2 {
+  background-image: linear-gradient(to right, rgb(20, 20, 175), rgb(103, 20, 20));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.contactForm {
+  background: rgba(255, 255, 255, 0.05);
+  /* Slight transparency */
+  backdrop-filter: blur(10px);
+  /* Glass effect */
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.inputGroup {
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  /* Stacks label on top of input */
+  gap: 8px;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgb(39, 7, 7);
+}
+
+.inputTextarea {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(88, 1, 1, 0.2);
+  background: rgba(0, 0, 0, 0.2);
+  color: rgb(2, 2, 58);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.inputTextarea:focus {
+  outline: none;
+  border-color: #a91079;
+  /* Accent purple */
+  box-shadow: 0 0 0 3px rgba(169, 16, 121, 0.3);
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #a91079;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: #570a57;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+

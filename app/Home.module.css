@@ -1,0 +1,11 @@
+.img {
+    border-radius: 11px;
+}
+
+.heading1 {
+    background: #b31414;
+    background: linear-gradient(207deg, rgba(179, 20, 20, 1) 0%, rgba(9, 9, 121, 1) 43%, rgba(0, 212, 255, 1) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}

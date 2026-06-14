@@ -1,0 +1,24 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: black;
+    color: white;
+}
+
+.links {
+  display: flex;
+  list-style: none;
+  gap: 20px; /* Space between links */
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  
+}
+
+.links a:hover {
+  text-decoration: underline;
+}

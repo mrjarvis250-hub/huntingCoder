@@ -1,0 +1,15 @@
+.slugs {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    flex-direction: column;
+    background-color:#040e12;
+    color: white;
+    font-size: larger;
+    gap: 14px;
+    padding: 1rem 3rem ;
+}
+
+.head1{
+    color: rgb(38, 38, 240);
+}

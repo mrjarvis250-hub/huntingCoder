@@ -1,0 +1,7 @@
+{
+    "title":"How to learn javascript",
+    "content":"Before diving into frameworks, your readers need to understand how the engine actually works. Variables & Data Types: Explain the difference between let, const, and the (now mostly avoided) var. Functions & Scope: Cover arrow functions versus traditional functions, and why  scope determines where a variable lives. DOM Manipulation: This is the magic of JS. Show them how to make a button change colors or hide text when clicked. Logic & Loops: If/else statements and the many ways to loop through data (for, while, forEach).",
+    "author":"Vansh shukla",
+    "date":"2026-03-10",
+    "slug":"how-to-learn-javascript"
+}

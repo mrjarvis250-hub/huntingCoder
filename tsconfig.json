@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/about/page.tsx", "app/blogs/page.tsx", "app/blogs/[slug]/page.tsx"  ],
   "exclude": ["node_modules"]
 }
